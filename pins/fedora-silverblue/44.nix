@@ -1,7 +1,7 @@
 {
   imageName = "quay.io/fedora-ostree-desktops/silverblue";
-  imageDigest = "sha256:f09aadbaa0e63f919183e1ffa3b7b8ca7b1013b9d3c96ec2b3787c2d3a70b578";
-  hash = "sha256-OVfqJRG739SOrjYM7ob+ZwDOWZjFy4w8cDg4WYcFSzQ=";
+  imageDigest = "sha256:806e1723c7ed988dadd274bad96ad832eb4e4626c048c40d5b83cdfad7592537";
+  hash = "sha256-OG9qCnG+jPOI0BJDjldcAZVOPXFqnMN7uLGHYrHaemY=";
   finalImageName = "quay.io/fedora-ostree-desktops/silverblue";
   finalImageTag = "44";
 }

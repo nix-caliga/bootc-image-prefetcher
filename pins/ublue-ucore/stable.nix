@@ -1,7 +1,7 @@
 {
   imageName = "ghcr.io/ublue-os/ucore";
-  imageDigest = "sha256:436d86fd9941d759bad916d6cdebb39da81047a135db7079b0f822002e72a2eb";
-  hash = "sha256-3l49c7dgbJHOwAAy/ZzxB/MiPpWuXSMz2Zpk3tNT08k=";
+  imageDigest = "sha256:f1b51e5c3062dda61d120582b3e2d719c74acf890aa12abf24be72d0e621516a";
+  hash = "sha256-smauLbslojNQFRfBgcbPGqBorZ1mquVaV3yIxyGPuHU=";
   finalImageName = "ghcr.io/ublue-os/ucore";
   finalImageTag = "stable";
 }
