@@ -79,13 +79,13 @@
   #     "44"
   #   ];
   # };
-  ublue-ucore = {
-    imageName = "ghcr.io/ublue-os/ucore";
-    tags = [
-      "stable"
-      # "latest"
-    ];
-  };
+  # ublue-ucore = {
+  #   imageName = "ghcr.io/ublue-os/ucore";
+  #   tags = [
+  #     "stable"
+  #     # "latest"
+  #   ];
+  # };
 
   # ublue-bluefin-dakota = {
   #   imageName = "ghcr.io/projectbluefin/dakota";
