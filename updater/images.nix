@@ -2,21 +2,20 @@
   fedora-bootc = {
     imageName = "quay.io/fedora/fedora-bootc";
     tags = [
-      "44"
       "45"
     ];
-    mirror = [ "44" ];
+    mirror = [ "45" ];
   };
   fedora-base-atomic = {
     imageName = "quay.io/fedora-ostree-desktops/base-atomic";
     tags = [
-      "44"
+      "45"
     ];
   };
   fedora-silverblue = {
     imageName = "quay.io/fedora-ostree-desktops/silverblue";
     tags = [
-      "44"
+      "45"
     ];
   };
   almalinux = {
