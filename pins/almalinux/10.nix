@@ -1,7 +1,7 @@
 {
   imageName = "quay.io/almalinuxorg/almalinux-bootc";
-  imageDigest = "sha256:57c72dfb2da50408590066043a51454cdf300199eaacc40eb7bf60fa2b03965c";
-  hash = "sha256-Qy2kliUJ2eONn/VzEGGpAA+AwMsNkYCCN1QkHVYtmjc=";
+  imageDigest = "sha256:7735348e054490dedad14ec88f0f24f5c4354d0900b7932b1ac8d7e3a8f28143";
+  hash = "sha256-9SNQhs1jGXz5jFYb1Qq4Akk+gf+m8AG+rj64jV2SgLc=";
   finalImageName = "quay.io/almalinuxorg/almalinux-bootc";
   finalImageTag = "10";
 }
