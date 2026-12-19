@@ -1,7 +1,7 @@
 {
   imageName = "quay.io/fedora-ostree-desktops/base-atomic";
-  imageDigest = "sha256:c24d945c893afd7e0ecbdce486b84245a6bbd4aa82c3d0b8dcd65961c99ecbcc";
-  hash = "sha256-fZN+t+Cp6ITMrgkB1A8ayP+U4PLBu9AKUfSdeYKysog=";
+  imageDigest = "sha256:9ea28c722ae95decae0f56ec142097ab0eb52ccde083d646a2be53d90b91aa36";
+  hash = "sha256-KriiT9EwLNTtdAG0YSYnRjBDEw9gJV64cH3NM+STahg=";
   finalImageName = "quay.io/fedora-ostree-desktops/base-atomic";
   finalImageTag = "45";
 }
