@@ -1,7 +1,7 @@
 {
   imageName = "quay.io/fedora/fedora-bootc";
-  imageDigest = "sha256:27b2e2f993f4cdcdac84e5818d47c25a7d4cd025c967f49186d7b6f4c64d350d";
-  hash = "sha256-0G6mChDfYUY1Z2lr0etOV+F5wdOhI8UQtQMMfOuJQXY=";
+  imageDigest = "sha256:a606338c2a6ce73e86bfca84aea68ca8068baae2662b5f38120b0c7aa78c0e6b";
+  hash = "sha256-V7kh6WFjTldcHeXQxqmoI1koXA+9D2l73ae2fN7gtpk=";
   finalImageName = "quay.io/fedora/fedora-bootc";
   finalImageTag = "45";
 }
